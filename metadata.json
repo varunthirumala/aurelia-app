@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia: Temple Escape",
+  "description": "A 3D endless runner adventure through ancient temples, tropical jungles, waterfall bridges, and obsidian caverns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
